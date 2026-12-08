@@ -1,4 +1,4 @@
-namespace SistemaMecanica_MNR
+namespace sistemaMecanica_DPL
 {
     public partial class Form1 : Form
     {
@@ -7,21 +7,33 @@ namespace SistemaMecanica_MNR
             InitializeComponent();
         }
 
-        private void txtSenha_TextChanged(object sender, EventArgs e)
+        private void Form1_Load(object sender, EventArgs e)
         {
+
+
 
         }
 
         private void btnEntrar_Click(object sender, EventArgs e)
         {
-            //Compara o contéudo de dois campos de texto ao mesmo tempo
-            if (txtLogin.Text == "Touro" && txtSenha.Text == "Mecanico")
+            if (txtLogin.Text == "Touro Mecanico" && txtSenha.Text == "144")
             {
-                telaInicial menu = new telaInicial();
+                Telainicial menu = new Telainicial();
                 menu.ShowDialog();
 
                 this.Hide();
+
             }
+        }
+
+        private void txtLogin_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void txtLogin_TextChanged_1(object sender, EventArgs e)
+        {
+
         }
     }
 }

@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace SistemaMecanica_MNR.Properties {
+namespace sistemaMecanica_DPL.Properties {
     using System;
     
     
@@ -39,7 +39,7 @@ namespace SistemaMecanica_MNR.Properties {
         internal static global::System.Resources.ResourceManager ResourceManager {
             get {
                 if (object.ReferenceEquals(resourceMan, null)) {
-                    global::System.Resources.ResourceManager temp = new global::System.Resources.ResourceManager("SistemaMecanica_MNR.Properties.Resources", typeof(Resources).Assembly);
+                    global::System.Resources.ResourceManager temp = new global::System.Resources.ResourceManager("sistemaMecanica_DPL.Properties.Resources", typeof(Resources).Assembly);
                     resourceMan = temp;
                 }
                 return resourceMan;
@@ -63,9 +63,29 @@ namespace SistemaMecanica_MNR.Properties {
         /// <summary>
         ///   Consulta um recurso localizado do tipo System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap artworks_cGZzsSI3LHT0NyfC_CV1j9Q_t500x500_removebg_preview {
+        internal static System.Drawing.Bitmap _67_caneta_azul {
             get {
-                object obj = ResourceManager.GetObject("artworks-cGZzsSI3LHT0NyfC-CV1j9Q-t500x500-removebg-preview", resourceCulture);
+                object obj = ResourceManager.GetObject("67-caneta-azul", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Consulta um recurso localizado do tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Touro {
+            get {
+                object obj = ResourceManager.GetObject("Touro", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Consulta um recurso localizado do tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Touro1 {
+            get {
+                object obj = ResourceManager.GetObject("Touro1", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }

@@ -1,4 +1,4 @@
-namespace SistemaMecanica_MNR
+namespace sistemaMecanica_DPL
 {
     internal static class Program
     {
